@@ -1,0 +1,27 @@
+distance_bands_miles: [5, 10, 25, 50, 100]
+
+exposure_weights:
+  band_0_5: 1.00
+  band_5_10: 0.75
+  band_10_25: 0.50
+  band_25_50: 0.25
+  band_50_100: 0.10
+
+momentum_weights:
+  yoy_loaded_import_growth: 0.40
+  three_month_momentum: 0.25
+  volume_percentile_12m: 0.15
+  project_score: 0.10
+  rail_connectivity_score: 0.10
+
+alert_thresholds:
+  loaded_import_yoy_growth: 0.10
+  reit_near_accelerating_port_pct: 0.10
+  high_exposure_z_score: 1.5
+
+paths:
+  properties: data/raw/industrial_reit_market_exposure.xlsx
+  ports: data/manual/ports.csv
+  projects: data/manual/port_projects.csv
+  monthly_teu: data/manual/port_monthly_teu.csv
+  exports: outputs/exports

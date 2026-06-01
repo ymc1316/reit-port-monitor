@@ -1,0 +1,10 @@
+project_id,port_id,project_name,project_type,description,announced_date,expected_completion_date,estimated_cost,capacity_added_teu,capacity_added_tonnage,rail_related_boolean,inland_port_related_boolean,source_url,confidence_level,status
+P001,la,San Pedro Bay rail efficiency package,rail intermodal expansion,On-dock rail and terminal rail fluidity improvements,2024-04-01,2027-12-31,1500000000,500000,,true,false,manual_seed,medium,planned
+P002,lb,Pier B on-dock rail support facility,rail intermodal expansion,Expanded rail support and yard capacity for container moves,2024-02-15,2032-12-31,1567000000,800000,,true,false,manual_seed,high,under construction
+P003,nynj,Port Newark wharf and berth modernization,berth deepening,Terminal modernization and berth resilience work,2025-06-01,2028-12-31,450000000,300000,,false,false,manual_seed,medium,planned
+P004,sav,Savannah container berth expansion,terminal expansion,Additional berth and yard capacity at Garden City Terminal,2025-03-15,2028-06-30,1200000000,1500000,,false,false,manual_seed,high,active
+P005,hou,Bayport channel and container yard expansion,terminal expansion,Yard densification and channel access upgrades,2024-09-01,2027-09-30,600000000,700000,,false,false,manual_seed,medium,active
+P006,chs,Leatherman terminal phase expansion,terminal expansion,Future phase adding container handling capacity,2025-01-20,2029-12-31,950000000,1000000,,false,false,manual_seed,medium,planned
+P007,vaf,Virginia inland rail corridor improvements,rail intermodal expansion,Intermodal connectivity improvements supporting inland distribution,2024-11-01,2027-06-30,350000000,450000,,true,true,manual_seed,medium,active
+P008,seatac,Tacoma terminal densification,crane addition,Additional ship-to-shore cranes and yard equipment,2025-05-01,2027-03-31,275000000,250000,,false,false,manual_seed,medium,planned
+P009,mob,Mobile harbor modernization,berth deepening,Channel deepening and terminal access improvements,2024-01-10,2026-12-31,366000000,300000,,false,false,manual_seed,high,under construction
